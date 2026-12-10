@@ -1,0 +1,6 @@
+#!/bin/bash
+read -p "What is your name?" name
+read -p "How old are you?" old
+read -p "Which operationsystem is your favorite?" operationsystem
+echo "$name $old $operationsystem
+"
