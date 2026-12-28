@@ -1,7 +1,7 @@
 #!/bin/bash
 name="Miani"
 age=17
-proffesion="DevSecOps enginerr"
+proffesion="DevSecOps engineer"
 
 echo "My name is $name"
 echo "I am $age years old"
